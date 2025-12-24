@@ -1,0 +1,7 @@
+0:0:0:0:0:0:0:1 - - [22/Nov/2025:11:52:37 +0530] "GET /SpringArithmeticProject-0.0.1-SNAPSHOT HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [22/Nov/2025:11:52:39 +0530] "GET /SpringArithmeticProject-0.0.1-SNAPSHOT/ HTTP/1.1" 200 512
+0:0:0:0:0:0:0:1 - - [22/Nov/2025:11:52:39 +0530] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [22/Nov/2025:11:52:45 +0530] "POST /SpringArithmeticProject-0.0.1-SNAPSHOT/operate HTTP/1.1" 200 70
+0:0:0:0:0:0:0:1 - - [22/Nov/2025:11:52:47 +0530] "GET /SpringArithmeticProject-0.0.1-SNAPSHOT/input.jsp HTTP/1.1" 200 512
+0:0:0:0:0:0:0:1 - - [22/Nov/2025:11:52:52 +0530] "POST /SpringArithmeticProject-0.0.1-SNAPSHOT/operate HTTP/1.1" 200 71
+0:0:0:0:0:0:0:1 - - [22/Nov/2025:11:52:55 +0530] "GET /SpringArithmeticProject-0.0.1-SNAPSHOT/input.jsp HTTP/1.1" 200 512

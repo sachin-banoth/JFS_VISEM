@@ -1,0 +1,49 @@
+22-Nov-2025 11:51:54.034 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/8.5.93
+22-Nov-2025 11:51:54.045 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 23 2023 22:43:14 UTC
+22-Nov-2025 11:51:54.048 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 8.5.93.0
+22-Nov-2025 11:51:54.050 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Nov-2025 11:51:54.051 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Nov-2025 11:51:54.052 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Nov-2025 11:51:54.054 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-21
+22-Nov-2025 11:51:54.057 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.9+7-LTS-338
+22-Nov-2025 11:51:54.060 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Nov-2025 11:51:54.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93
+22-Nov-2025 11:51:54.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93
+22-Nov-2025 11:51:54.066 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Nov-2025 11:51:54.066 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Nov-2025 11:51:54.066 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Nov-2025 11:51:54.068 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Nov-2025 11:51:54.068 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Nov-2025 11:51:54.068 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\conf\logging.properties
+22-Nov-2025 11:51:54.069 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Nov-2025 11:51:54.071 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Nov-2025 11:51:54.072 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Nov-2025 11:51:54.074 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+22-Nov-2025 11:51:54.075 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93
+22-Nov-2025 11:51:54.076 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93
+22-Nov-2025 11:51:54.082 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\temp
+22-Nov-2025 11:51:54.087 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.38] using APR version [1.7.4].
+22-Nov-2025 11:51:54.088 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [{4}].
+22-Nov-2025 11:51:54.088 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+22-Nov-2025 11:51:54.102 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1v  1 Aug 2023]
+22-Nov-2025 11:51:54.217 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Nov-2025 11:51:54.311 INFO [main] org.apache.catalina.startup.Catalina.load Initialization processed in 2101 ms
+22-Nov-2025 11:51:54.435 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Nov-2025 11:51:54.436 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/8.5.93]
+22-Nov-2025 11:51:54.587 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\CubeGeneratorWeb.war]
+22-Nov-2025 11:51:55.351 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\CubeGeneratorWeb.war] has finished in [764] ms
+22-Nov-2025 11:51:55.386 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\SpringArithmeticProject-0.0.1-SNAPSHOT.war]
+22-Nov-2025 11:51:57.814 INFO [localhost-startStop-1] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Nov-2025 11:51:57.829 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\SpringArithmeticProject-0.0.1-SNAPSHOT.war] has finished in [2,443] ms
+22-Nov-2025 11:51:57.832 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\docs]
+22-Nov-2025 11:51:57.913 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\docs] has finished in [81] ms
+22-Nov-2025 11:51:57.913 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\examples]
+22-Nov-2025 11:51:59.434 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\examples] has finished in [1,521] ms
+22-Nov-2025 11:51:59.437 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\host-manager]
+22-Nov-2025 11:51:59.515 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\host-manager] has finished in [79] ms
+22-Nov-2025 11:51:59.516 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\manager]
+22-Nov-2025 11:51:59.598 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\manager] has finished in [82] ms
+22-Nov-2025 11:51:59.600 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\ROOT]
+22-Nov-2025 11:51:59.651 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [D:\JFS NOV 2025\SOFTWARES NEEDED\apache-tomcat-8.5.93-windows-x64\apache-tomcat-8.5.93\webapps\ROOT] has finished in [49] ms
+22-Nov-2025 11:51:59.659 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Nov-2025 11:51:59.729 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 5413 ms
